@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "btc": {
-    "direction": "long",
-    "price": 47046,
-    "entry": 46810.77,
-    "stop": 46340.31,
-    "tp1": 47516.46,
-    "tp2": 48222.149999999994,
-    "pivot": 47046,
+    "direction": "neutral",
+    "price": 47035,
+    "entry": 46799.825,
+    "stop": 46329.475,
+    "tp1": 47505.35,
+    "tp2": 48210.87499999999,
+    "pivot": 47035,
     "support": [
-      46575.54,
-      46105.08
+      46564.65,
+      46094.299999999996
     ],
     "resistance": [
-      47516.46,
-      47986.92
+      47505.35,
+      47975.700000000004
     ],
-    "marketStructure": "CoinGecko 实时价格：$47,046.00。24h 变化：数据获取中。",
-    "coreThesis": "BTC 当前报价 $47,046.00。等待市场数据接入后更新完整分析。"
+    "marketStructure": "CoinGecko 实时价格：$47,035.00。24h 变化：数据获取中。",
+    "coreThesis": "BTC 当前报价 $47,035.00。等待市场数据接入后更新完整分析。"
   },
   "eth": {
     "direction": "neutral",
@@ -40,10 +40,10 @@
   },
   "onchain": {
     "btc": {
-      "exchangeBalance": "-2,800",
-      "oiChange": "+3.2%",
-      "funding": "0.010%",
-      "netFlow7d": "-1,200"
+      "exchangeBalance": "-500",
+      "oiChange": "+0.5%",
+      "funding": "0.001%",
+      "netFlow7d": "-300"
     },
     "eth": {
       "exchangeBalance": "-500",
